@@ -2,6 +2,86 @@ import { Research } from "./types";
 
 export const researchPosts: Research[] = [
   {
+    title: "The Paradox of Inspiration",
+    description: "Wanting to make something like Farza turned into wanting to become Farza. Notes on getting back to the kid who just made things.",
+    date: "2026-11-29T12:00:00.000Z",
+    slug: { current: "the-paradox-of-inspiration" },
+    cover: "/covers/the-paradox-of-inspiration.jpg",
+    coverCredit: "© 2013 Studio Ghibli, NDHDMTK",
+    coverAspect: "5 / 2",
+    tags: [{ name: "Thoughts", slug: { current: "thoughts" } }],
+    markdown: `When I was a kid, I spent months making games nobody would ever play.
+
+<figure>
+  <img src="/research/the-paradox-of-inspiration/hackathon.jpg" alt="Me with my classmates and teachers after winning a hackathon in 4th class, circled in red" />
+  <figcaption>me winning a hackathon in 4th class</figcaption>
+</figure>
+
+I had this old laptop running Windows 7 that couldn't support the latest version of Unity. I would spend weeks rewriting features just to make them work on an older version.
+
+It's funny. Nobody was paying me to learn the physics behind the trajectory of a missile. I just wanted my missiles to fly a certain way. And somehow, that was enough.
+
+As I grew older, I got pretty good at programming and, at one point, good amount of money. But once I did, I felt a little lost. I hadn't made enough money to retire or anything, but I didn't know what I wanted to do next.
+
+Until then, I had spent my life making whatever looked cool to me. Now, nothing seemed particularly cool.
+
+One evening, while looking for something to watch over dinner, I came across a livestream from something called Buildspace, which I had registered for out of curiosity.
+
+Sometimes I wonder what would've happened if I hadn't clicked on it.
+
+That's when I first saw @FarzaTV.
+
+It's hard to explain what I felt that evening without sounding a little insane. I remember the posters behind him, the way he spoke
+
+<figure>
+  <img src="/research/the-paradox-of-inspiration/farza-and-bonzo.jpg" alt="Farza and Bonzo on the Buildspace s5 kickoff livestream, with posters on the wall behind them" />
+  <figcaption>farza w bonzo, see the poster in bg so cool</figcaption>
+</figure>
+
+It felt like watching Bob Ross paint, except the thing being made was a company.
+
+Until then, I had thought of companies as serious things that existed to make money. I never knew you could express so much of yourself through one. There was something beautiful about the amount of personality he put into his work.
+
+I remember wanting to have posters like those in my own office someday. Such a small, stupid detail, but I still think about it.
+
+For the first time in a while, I felt like the kid writing random scripts on his Windows 7 laptop.
+
+But somewhere along the way, wanting to make something like Farza turned into wanting to become Farza.
+
+I copied parts of his newsletter, studied his launches, recreated one of his products, and became obsessed with going viral. I thought that if I did things the way he did, I could eventually make something as beautiful as Buildspace.
+
+The more I tried, the less I enjoyed building. I started caring more about how many people saw my work than whether anyone actually used it.
+
+Which is funny, because what I loved most about Farza was how much of himself I could see in his work. And here I was, slowly removing myself from mine.
+
+I still get inspired by people all the time. Watching Dhravya build Supermemory makes me want to write better software. Watching Bonzo's videos makes me want to pick up a camera.
+
+I don't think there's anything wrong with wanting to recreate something you love. That's how I learned most of what I know.
+
+But there's a difference between looking at someone's work and thinking, I want to make something that beautiful, and looking at someone and thinking, I wish I were them.
+
+For a long time, I thought great people had some sort of vision that I was missing. I felt stupid for not knowing what I wanted to build five years from now.
+
+But when I was making games as a kid, I barely knew what I was going to make the next day. I just kept finding things I wanted to try.
+
+Lately, I've realized that the person I want to become is probably a lot closer to the kid I used to be.
+
+That kid would've lost his mind if someone told him he could try a hundred different ideas, even if most of them failed.
+
+I still want to build a company with its own personality. I want to make beautiful videos. I want to make something that makes someone feel the way I felt watching that Buildspace Vids.
+
+And maybe it's the goofy kid in me, the one willing to make cringe videos, ask stupid questions, and spend an unreasonable amount of time on something he finds cool, who will eventually make it happen.
+
+I hope I keep finding people whose work makes my eyes light up.
+
+And I hope I never get so caught up in becoming someone great that I forget how much fun it is to make something cool.
+
+Shrit
+
+*I'm still figuring this out, idk if this is common for everyone, it's just something I've noticed about myself recently, something I'm trying to change, and felt like writing about.*
+`,
+  },
+  {
     title: "Your Mom Doesn’t Care Which Model You Use",
     description: "What I found when I started asking people in college what they do with AI.",
     date: "2026-11-03T12:00:00.000Z",
