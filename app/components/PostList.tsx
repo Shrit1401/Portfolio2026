@@ -13,6 +13,17 @@ export type PostListItem = {
   external?: boolean;
 };
 
+/**
+ * Images are served as-is (images.unoptimized), so ask Substack's own CDN for a
+ * thumbnail-sized copy instead of the full original. Other URLs pass through.
+ */
+function thumb(src: string) {
+  return src.replace(
+    /^(https:\/\/substackcdn\.com\/image\/fetch\/\$s_![^,]+!,)(?!w_)/,
+    "$1w_480,c_limit,",
+  );
+}
+
 /** Thumbnail-left list, used for /posts and the newsletter feed. */
 export default function PostList({ items }: { items: PostListItem[] }) {
   return (
@@ -23,7 +34,7 @@ export default function PostList({ items }: { items: PostListItem[] }) {
             <div className="relative aspect-[16/9] w-28 shrink-0 overflow-hidden bg-line sm:w-40">
               {item.image && (
                 <Image
-                  src={item.image}
+                  src={thumb(item.image)}
                   alt=""
                   fill
                   sizes="160px"

@@ -44,7 +44,8 @@ type Row = {
   posterDims?: { width: number; height: number } | null;
 };
 
-const IMAGE_WIDTH = 900;
+// Pins render ~280px wide; 640 covers 2x screens without shipping 900px images.
+const IMAGE_WIDTH = 640;
 
 function toPin(row: Row): Pin | null {
   const key = row._key;

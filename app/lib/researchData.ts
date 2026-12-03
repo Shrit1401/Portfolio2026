@@ -370,7 +370,7 @@ ShritGPT: is study newsletter building so for properly not insane more study shi
 
 which if u think is pretty cool that it can form words which are actually not in the training data, but it's really really wrong so I had go and add small section such as dm answers for tokens to more about me more easily
 
-![Screenshot 2026-05-20 at 12.50.09 PM](/research/making-ur-own-gpt/Screenshot_2026-05-20_at_12.50.09_PM.png)
+![Screenshot 2026-05-20 at 12.50.09 PM](/research/making-ur-own-gpt/Screenshot_2026-05-20_at_12.50.09_PM.webp)
 
 i personally don't like to use much filler words when talking to someone on text, if u want u can add filler words
 
@@ -390,7 +390,7 @@ we need method to encode and decode our data, openai using https://github.com/op
 
 After splitting 90% of data for training we want our model to predict the next character, in the world of transformers we call them **token,** we wanted something to test and train our data so we try to train the model with the possible targets of the token
 
-![Screenshot 2026-05-20 at 2.01.23 PM](/research/making-ur-own-gpt/Screenshot_2026-05-20_at_2.01.23_PM.png)
+![Screenshot 2026-05-20 at 2.01.23 PM](/research/making-ur-own-gpt/Screenshot_2026-05-20_at_2.01.23_PM.webp)
 
 # Training The Model (Bigram Language Model)
 
@@ -465,7 +465,7 @@ It's a regularization technique where model shuts off a subset of neurons, the m
 
 Awesome our basic system to make a basic system optimized pipelin for the is done, it looks something like this
 
-![Architecture diagram](/research/making-ur-own-gpt/image.png)
+![Architecture diagram](/research/making-ur-own-gpt/image.webp)
 
 # Scaling Up
 
@@ -534,7 +534,7 @@ So you only sample from the **top 25** (my default) most likely next characters.
 
 ## Checkpoint & Point Loss
 
-![Screenshot 2026-05-21 at 11.28.24 AM](/research/making-ur-own-gpt/Screenshot_2026-05-21_at_11.28.24_AM.png)
+![Screenshot 2026-05-21 at 11.28.24 AM](/research/making-ur-own-gpt/Screenshot_2026-05-21_at_11.28.24_AM.webp)
 
 The Final model took ~270 minutes to train & finetune, it was really hard for me, plus if i wanted to keep talking to model with this model i have to wait for another 270min, instead of that I added checkpoints which will save the weights, and started logging the loss with time to generate graphs
 
@@ -542,7 +542,7 @@ The Final model took ~270 minutes to train & finetune, it was really hard for me
 
 Training in the terminal is fine, but i wanted to make the user experience much better, so a simple api endpoint and a html file by claude made this
 
-![Screenshot 2026-05-21 at 11.46.24 AM](/research/making-ur-own-gpt/Screenshot_2026-05-21_at_11.46.24_AM.png)
+![Screenshot 2026-05-21 at 11.46.24 AM](/research/making-ur-own-gpt/Screenshot_2026-05-21_at_11.46.24_AM.webp)
 
 ### API Endpoints
 
@@ -574,7 +574,7 @@ After doing this changes, it took a whooping ~270 minutes for a full dataset com
 
 We tried creating a small GPT, if u want the full code go to this repo: https://github.com/Shrit1401/ShritGPT, ofcourse even though I smashed everything about myself as data it's still not upto the mark of a proper llm like OpenAI's GPT 3, bcz we had restrain the compute and data, the model base will stay the same, to scale we might add more Notes to compute
 
-![Screenshot 2026-05-21 at 11.53.01 AM](/research/making-ur-own-gpt/Screenshot_2026-05-21_at_11.53.01_AM.png)
+![Screenshot 2026-05-21 at 11.53.01 AM](/research/making-ur-own-gpt/Screenshot_2026-05-21_at_11.53.01_AM.webp)
 
 The text is producing is not propr he doesn't know anything apart from me and all my details, not even proper english. It was really fun project honestly, a very nice way to know how llms respond
 
